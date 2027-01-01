@@ -1,0 +1,11 @@
+{
+  "FileVersion": 3,
+  "Version": 1,
+  "VersionName": "0.1.0",
+  "FriendlyName": "HollowKit",
+  "Description": "Camera-based interaction and animated HUD for single-player games.",
+  "Category": "Gameplay",
+  "IsBetaVersion": true,
+  "CanContainContent": false,
+  "Modules": [{"Name":"HollowKit","Type":"Runtime","LoadingPhase":"Default"}]
+}
